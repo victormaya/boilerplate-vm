@@ -1,0 +1,24 @@
+.card {
+  background-color: var(--background-secondary);
+  border: 1px solid var(--primary);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+
+  transition:
+    background-color 0.2s ease-in-out,
+    border-color 0.2s ease-in-out;
+}
+
+.cardTitle {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+/* Opcional: Você pode até mesmo ter estilos específicos 
+  dentro do module, embora usar variáveis seja mais limpo.
+  
+  :global([data-theme="dark"]) .cardTitle {
+    color: #alguma-outra-cor-especifica-pro-dark-mode;
+  }
+*/
